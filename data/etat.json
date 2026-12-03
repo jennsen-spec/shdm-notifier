@@ -3,6 +3,74 @@
   "logements": {
    "nodes": [
     {
+     "id": "cG9zdDo0NjU2Nw==",
+     "title": "31266-3001",
+     "uri": "/fr/logement/31266-3001",
+     "slug": "31266-3001",
+     "logementFields": {
+      "prix": 973,
+      "numeroLogement": "3001",
+      "chambre": 2,
+      "etage": null,
+      "date": "2027-01-01T00:00:00+00:00",
+      "typologie": [
+       "4 1/2"
+      ],
+      "handicape": false,
+      "adapte": false,
+      "chauffage": false,
+      "electricite": false,
+      "eauChaude": false,
+      "balcon": false,
+      "deuxEtage": false,
+      "plancherBois": false,
+      "portePatio": false,
+      "positionFenetreEst": false,
+      "positionFenetreNord": false,
+      "positionFenetreOuest": false,
+      "positionFenetreSud": false,
+      "positionImmeuble": null,
+      "afficherMessageCriteresRevenusMaximaux": false,
+      "medias": null,
+      "autonomie": {
+       "edges": [
+        {
+         "node": {
+          "id": "dGVybTo2MDgy",
+          "name": "Pour tous"
+         }
+        }
+       ]
+      },
+      "quartier": {
+       "nodes": [
+        {
+         "title": "Mercier-Hochelaga-Maisonneuve"
+        }
+       ]
+      },
+      "immeuble": {
+       "nodes": [
+        {
+         "title": "3520-60, Lafontaine",
+         "buildingFields": {
+          "adresse": "3520-60, Lafontaine",
+          "medias": [
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/2015/01/3567-lafontaine.jpg"
+             }
+            }
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
      "id": "cG9zdDo0NjQ0OA==",
      "title": "50430-0005",
      "uri": "/fr/logement/50430-0005",
@@ -128,6 +196,130 @@
             "media": {
              "node": {
               "sourceUrl": "https://www.shdm.org/app/uploads/uncategorized/3280pepiniere.jfif"
+             }
+            }
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "cG9zdDo0NjMyNA==",
+     "title": "20502-0307",
+     "uri": "/fr/logement/46324",
+     "slug": "46324",
+     "logementFields": {
+      "prix": 861,
+      "numeroLogement": "0307",
+      "chambre": 1,
+      "etage": 3,
+      "date": "2027-01-01T00:00:00+00:00",
+      "typologie": [
+       "3 1/2"
+      ],
+      "handicape": true,
+      "adapte": false,
+      "chauffage": false,
+      "electricite": false,
+      "eauChaude": false,
+      "balcon": false,
+      "deuxEtage": false,
+      "plancherBois": false,
+      "portePatio": false,
+      "positionFenetreEst": false,
+      "positionFenetreNord": false,
+      "positionFenetreOuest": false,
+      "positionFenetreSud": false,
+      "positionImmeuble": null,
+      "afficherMessageCriteresRevenusMaximaux": false,
+      "medias": null,
+      "autonomie": {
+       "edges": [
+        {
+         "node": {
+          "id": "dGVybTo2MDc4",
+          "name": "Autonomie+ (55 ans et plus)"
+         }
+        }
+       ]
+      },
+      "quartier": {
+       "nodes": [
+        {
+         "title": "Mercier-Hochelaga-Maisonneuve"
+        }
+       ]
+      },
+      "immeuble": {
+       "nodes": [
+        {
+         "title": "LE DE ROUVILLE",
+         "buildingFields": {
+          "adresse": "3350, rue Sainte-Catherine Est",
+          "medias": [
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/rouville_011.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/shdm-employes/rouville_003.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/rouville_012.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/residents-autonomie-plus/rouville_02654b4301ce828454b58b2566bc6.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/rouville_017.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/rouville_021.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/residents-autonomie-plus/rouville_02554b43020f0784.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/rouville_028.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/rouville_031.jpg"
              }
             }
            }
@@ -343,20 +535,20 @@
      }
     },
     {
-     "id": "cG9zdDoyNjg1MA==",
-     "title": "20500-0402",
-     "uri": "/fr/logement/20500-0402",
-     "slug": "20500-0402",
+     "id": "cG9zdDo0NTMyNw==",
+     "title": "30237-0204",
+     "uri": "/fr/logement/30237-0204",
+     "slug": "30237-0204",
      "logementFields": {
-      "prix": 944,
-      "numeroLogement": "0402",
+      "prix": 917,
+      "numeroLogement": "0204",
       "chambre": 1,
-      "etage": 4,
+      "etage": null,
       "date": "2027-01-01T00:00:00+00:00",
       "typologie": [
        "3 1/2"
       ],
-      "handicape": true,
+      "handicape": false,
       "adapte": false,
       "chauffage": false,
       "electricite": false,
@@ -371,49 +563,13 @@
       "positionFenetreSud": false,
       "positionImmeuble": null,
       "afficherMessageCriteresRevenusMaximaux": false,
-      "medias": [
-       {
-        "media": {
-         "node": {
-          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/hector_vinet_9555-rue-hochelaga_app213_3demi-yvesmartinallard-2050.jpg"
-         }
-        }
-       },
-       {
-        "media": {
-         "node": {
-          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/hector_vinet_9555-rue-hochelaga_app213_3demi-yvesmartinallard-2065.jpg"
-         }
-        }
-       },
-       {
-        "media": {
-         "node": {
-          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/hector_vinet_9555-rue-hochelaga_app213_3demi-yvesmartinallard-2077.jpg"
-         }
-        }
-       },
-       {
-        "media": {
-         "node": {
-          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/hector_vinet_9555-rue-hochelaga_app213_3demi-yvesmartinallard-2089.gif"
-         }
-        }
-       },
-       {
-        "media": {
-         "node": {
-          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/hector_vinet_9555-rue-hochelaga_app213_3demi-yvesmartinallard-2107.gif"
-         }
-        }
-       }
-      ],
+      "medias": null,
       "autonomie": {
        "edges": [
         {
          "node": {
-          "id": "dGVybTo2MDc4",
-          "name": "Autonomie+ (55 ans et plus)"
+          "id": "dGVybTo2MDgy",
+          "name": "Pour tous"
          }
         }
        ]
@@ -421,35 +577,21 @@
       "quartier": {
        "nodes": [
         {
-         "title": "Mercier-Hochelaga-Maisonneuve"
+         "title": "Ahuntsic-Cartierville"
         }
        ]
       },
       "immeuble": {
        "nodes": [
         {
-         "title": "LE HECTOR-VINET",
+         "title": "10690, Francis",
          "buildingFields": {
-          "adresse": "9555, rue Hochelaga",
+          "adresse": "10690, Francis",
           "medias": [
            {
             "media": {
              "node": {
-              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/hector-vinet-9555-hochelaga-01.jpg"
-             }
-            }
-           },
-           {
-            "media": {
-             "node": {
-              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/hector-vinet-9555-hochelaga-02.jpg"
-             }
-            }
-           },
-           {
-            "media": {
-             "node": {
-              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/hector-vinet-9555-hochelaga-03.jpg"
+              "sourceUrl": "https://www.shdm.org/app/uploads/immeubles-pour-tous/30237_10690_f1.jpg"
              }
             }
            }
@@ -579,11 +721,143 @@
        ]
       }
      }
+    },
+    {
+     "id": "cG9zdDoyNzM5NA==",
+     "title": "20505 – 0311",
+     "uri": "/fr/logement/20505-0311",
+     "slug": "20505-0311",
+     "logementFields": {
+      "prix": 914,
+      "numeroLogement": "0311",
+      "chambre": 1,
+      "etage": 3,
+      "date": "2027-01-01T00:00:00+00:00",
+      "typologie": [
+       "3 1/2"
+      ],
+      "handicape": true,
+      "adapte": false,
+      "chauffage": false,
+      "electricite": false,
+      "eauChaude": false,
+      "balcon": true,
+      "deuxEtage": false,
+      "plancherBois": false,
+      "portePatio": false,
+      "positionFenetreEst": false,
+      "positionFenetreNord": false,
+      "positionFenetreOuest": false,
+      "positionFenetreSud": false,
+      "positionImmeuble": null,
+      "afficherMessageCriteresRevenusMaximaux": false,
+      "medias": [
+       {
+        "media": {
+         "node": {
+          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/desormeaux-8711notredame-app408-3demi.1.jpg"
+         }
+        }
+       },
+       {
+        "media": {
+         "node": {
+          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/desormeaux-8711notredame-app408-3demi.2.jpg"
+         }
+        }
+       },
+       {
+        "media": {
+         "node": {
+          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/desormeaux-8711notredame-app408-3demi.3.jpg"
+         }
+        }
+       },
+       {
+        "media": {
+         "node": {
+          "sourceUrl": "https://www.shdm.org/app/uploads/typologies-autonomie-plus/desormeaux-8711notredame-app408-3demi.4.jpg"
+         }
+        }
+       }
+      ],
+      "autonomie": {
+       "edges": [
+        {
+         "node": {
+          "id": "dGVybTo2MDc4",
+          "name": "Autonomie+ (55 ans et plus)"
+         }
+        }
+       ]
+      },
+      "quartier": {
+       "nodes": [
+        {
+         "title": "Mercier-Hochelaga-Maisonneuve"
+        }
+       ]
+      },
+      "immeuble": {
+       "nodes": [
+        {
+         "title": "LE DES ORMEAUX",
+         "buildingFields": {
+          "adresse": "8711, rue Notre-Dame E",
+          "medias": [
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/desormeaux_020.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/desormeaux_029.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/desormeaux_042.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/desormeaux_043.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/residents-autonomie-plus/desormeaux_04554b43067a9d9c.jpg"
+             }
+            }
+           },
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/shdm-employes/desormeaux_05354b43064c24bf.jpg"
+             }
+            }
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
     }
    ],
    "pageInfo": {
     "offsetPagination": {
-     "total": 7
+     "total": 12
     }
    }
   }
