@@ -3,74 +3,6 @@
   "logements": {
    "nodes": [
     {
-     "id": "cG9zdDo0NjU2Nw==",
-     "title": "31266-3001",
-     "uri": "/fr/logement/31266-3001",
-     "slug": "31266-3001",
-     "logementFields": {
-      "prix": 973,
-      "numeroLogement": "3001",
-      "chambre": 2,
-      "etage": null,
-      "date": "2027-01-01T00:00:00+00:00",
-      "typologie": [
-       "4 1/2"
-      ],
-      "handicape": false,
-      "adapte": false,
-      "chauffage": false,
-      "electricite": false,
-      "eauChaude": false,
-      "balcon": false,
-      "deuxEtage": false,
-      "plancherBois": false,
-      "portePatio": false,
-      "positionFenetreEst": false,
-      "positionFenetreNord": false,
-      "positionFenetreOuest": false,
-      "positionFenetreSud": false,
-      "positionImmeuble": null,
-      "afficherMessageCriteresRevenusMaximaux": false,
-      "medias": null,
-      "autonomie": {
-       "edges": [
-        {
-         "node": {
-          "id": "dGVybTo2MDgy",
-          "name": "Pour tous"
-         }
-        }
-       ]
-      },
-      "quartier": {
-       "nodes": [
-        {
-         "title": "Mercier-Hochelaga-Maisonneuve"
-        }
-       ]
-      },
-      "immeuble": {
-       "nodes": [
-        {
-         "title": "3520-60, Lafontaine",
-         "buildingFields": {
-          "adresse": "3520-60, Lafontaine",
-          "medias": [
-           {
-            "media": {
-             "node": {
-              "sourceUrl": "https://www.shdm.org/app/uploads/2015/01/3567-lafontaine.jpg"
-             }
-            }
-           }
-          ]
-         }
-        }
-       ]
-      }
-     }
-    },
-    {
      "id": "cG9zdDo0NjQ0OA==",
      "title": "50430-0005",
      "uri": "/fr/logement/50430-0005",
@@ -320,6 +252,74 @@
             "media": {
              "node": {
               "sourceUrl": "https://www.shdm.org/app/uploads/autonomie-plus/rouville_031.jpg"
+             }
+            }
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "cG9zdDo0NjA3MQ==",
+     "title": "50430-0011",
+     "uri": "/fr/logement/50430-0011-2",
+     "slug": "50430-0011-2",
+     "logementFields": {
+      "prix": 1665,
+      "numeroLogement": "0011",
+      "chambre": 2,
+      "etage": null,
+      "date": "2027-01-01T00:00:00+00:00",
+      "typologie": [
+       "4 1/2"
+      ],
+      "handicape": false,
+      "adapte": false,
+      "chauffage": false,
+      "electricite": false,
+      "eauChaude": false,
+      "balcon": false,
+      "deuxEtage": false,
+      "plancherBois": false,
+      "portePatio": false,
+      "positionFenetreEst": false,
+      "positionFenetreNord": false,
+      "positionFenetreOuest": false,
+      "positionFenetreSud": false,
+      "positionImmeuble": null,
+      "afficherMessageCriteresRevenusMaximaux": false,
+      "medias": null,
+      "autonomie": {
+       "edges": [
+        {
+         "node": {
+          "id": "dGVybTo2MDgy",
+          "name": "Pour tous"
+         }
+        }
+       ]
+      },
+      "quartier": {
+       "nodes": [
+        {
+         "title": "Rosemont-La-Petite-Patrie"
+        }
+       ]
+      },
+      "immeuble": {
+       "nodes": [
+        {
+         "title": "5697, De Lorimier",
+         "buildingFields": {
+          "adresse": "5697, De Lorimier",
+          "medias": [
+           {
+            "media": {
+             "node": {
+              "sourceUrl": "https://www.shdm.org/app/uploads/2025/11/5697_delorimier1.jpg"
              }
             }
            }
@@ -857,7 +857,7 @@
    ],
    "pageInfo": {
     "offsetPagination": {
-     "total": 12
+     "total": 14
     }
    }
   }
